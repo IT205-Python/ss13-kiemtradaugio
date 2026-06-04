@@ -16,7 +16,8 @@ while choice != 4:
     if choice == 1:
         is_corrected = False
         while not is_corrected:
-            new_id = len(employees) +1
+            current_id = 101
+            new_id = current_id +1
             new_name = input("Nhập tên nhân viên mới: ").strip()
             new_salary = float(input("Nhập lương của nhân viên: "))
             if new_name == "":
